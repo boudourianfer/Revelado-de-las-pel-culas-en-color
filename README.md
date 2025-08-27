@@ -1,1 +1,4 @@
-# Revelado-de-las-pel-culas-en-color
+# Revelado-de-las-películas-en-color
+Cuando la película en color ha sido expuesta ya, el revelado hace el fabricante, a través del comerciante que ha vendido la película, o bien el mismo usuario, dependiendo ello de las características de la película y de las preferencias del interesado.
+Algunos materiales negativos en color son revelados únicamente por laboratorios especializados que indican los fabricantes. Hay que entregar la película al comerciante fotográfico habitual, quien la envía al laboratorio.
+Algunas películas cuyo coste de revelado no va incluido en al precio de compra, pueden ser reveladas en casa por el propio usuario, quien se sirve de adminículos especiales para dicha operación, que se expenden en los comercios del ramo. Estas películas vienen señaladas. Naturalmente, si el usuario lo desea, puede confiar esta operación a los muchos comerciantes fotográficos especializados que existen.
